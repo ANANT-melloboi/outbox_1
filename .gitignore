@@ -1,0 +1,19 @@
+node_modules/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+coverage/
+
+# Local databases and logs
+*.log
+.prisma/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/*.code-workspace
